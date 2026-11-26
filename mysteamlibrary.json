@@ -1,24 +1,24 @@
 {
-  "export_date": "2026-10-28T16:06:06.431Z",
+  "export_date": "2026-11-26T09:03:52.445Z",
   "steamid64": "76561198050969295",
   "vanity": "-",
-  "personaname": "76561198050969295",
+  "personaname": "(^itzagud.net*0)",
   "profile_url": "https://steamcommunity.com/profiles/76561198050969295/",
   "avatar_url": "https://avatars.steamstatic.com/e2e0ddd4fbb464eaa08c7d9727d6411b3f6730ad_full.jpg",
   "statistics": {
-    "total_hours": 6247.9,
-    "total_games": 636,
+    "total_hours": 6676.4,
+    "total_games": 655,
     "unplayed_games": 193,
-    "average_hours": 14.1,
+    "average_hours": 14.5,
     "most_played": {
       "name": "Void War",
-      "hours": 514.5
+      "hours": 683.9
     }
   },
   "games": [
     {
       "name": "Void War",
-      "playtime_hours": 514.5,
+      "playtime_hours": 683.9,
       "appid": 2853590
     },
     {
@@ -127,9 +127,24 @@
       "appid": 12140
     },
     {
+      "name": "Island Sort Demo",
+      "playtime_hours": 44.3,
+      "appid": 5426450
+    },
+    {
       "name": "Magic: The Gathering Arena",
       "playtime_hours": 43.4,
       "appid": 2141910
+    },
+    {
+      "name": "Raid of Lust: Match & Magic",
+      "playtime_hours": 43,
+      "appid": 4596170
+    },
+    {
+      "name": "Keylocker | Turn Based Cyberpunk Action",
+      "playtime_hours": 42.9,
+      "appid": 1325040
     },
     {
       "name": "Spooky Bonus",
@@ -322,6 +337,11 @@
       "appid": 2361480
     },
     {
+      "name": "Trivia Vault: Mini Mixed Trivia",
+      "playtime_hours": 19.3,
+      "appid": 706320
+    },
+    {
       "name": "Heroes of Annihilated Empires",
       "playtime_hours": 19.1,
       "appid": 4800
@@ -352,9 +372,19 @@
       "appid": 227000
     },
     {
+      "name": "Gravity Circuit",
+      "playtime_hours": 16.4,
+      "appid": 858710
+    },
+    {
       "name": "Crysis 2 Maximum Edition",
       "playtime_hours": 16.1,
       "appid": 108800
+    },
+    {
+      "name": "Grav Blazer",
+      "playtime_hours": 16,
+      "appid": 657590
     },
     {
       "name": "HITMAN™ 2",
@@ -390,6 +420,11 @@
       "name": "Super Fantasy Kingdom",
       "playtime_hours": 13.5,
       "appid": 2289750
+    },
+    {
+      "name": "Conquest Dark",
+      "playtime_hours": 12.5,
+      "appid": 3238670
     },
     {
       "name": "Mafia II (Classic)",
@@ -467,6 +502,11 @@
       "appid": 10
     },
     {
+      "name": "Asgard's Fall — Viking Survivors",
+      "playtime_hours": 9.6,
+      "appid": 2780710
+    },
+    {
       "name": "Anodyne",
       "playtime_hours": 9.5,
       "appid": 234900
@@ -487,14 +527,34 @@
       "appid": 204530
     },
     {
+      "name": "Pseudoregalia",
+      "playtime_hours": 9.3,
+      "appid": 2365810
+    },
+    {
+      "name": "Urban Jungle",
+      "playtime_hours": 9.2,
+      "appid": 2744010
+    },
+    {
       "name": "The Lord of the Rings Online™",
       "playtime_hours": 9,
       "appid": 212500
     },
     {
+      "name": "He is Coming Demo",
+      "playtime_hours": 9,
+      "appid": 2984660
+    },
+    {
       "name": "Sniper Elite 3",
       "playtime_hours": 8.3,
       "appid": 238090
+    },
+    {
+      "name": "Shovel Knight: King of Cards",
+      "playtime_hours": 8.2,
+      "appid": 1116780
     },
     {
       "name": "METAL GEAR SOLID V: GROUND ZEROES",
@@ -505,6 +565,11 @@
       "name": "Hell Clock",
       "playtime_hours": 7.8,
       "appid": 1782460
+    },
+    {
+      "name": "Slutopia",
+      "playtime_hours": 7.5,
+      "appid": 4612690
     },
     {
       "name": "Far Cry® 3 Blood Dragon",
@@ -537,9 +602,19 @@
       "appid": 29180
     },
     {
+      "name": "Toy Shire",
+      "playtime_hours": 6.4,
+      "appid": 2361460
+    },
+    {
       "name": "Call of Juarez Gunslinger",
       "playtime_hours": 6.3,
       "appid": 204450
+    },
+    {
+      "name": "GUNTOUCHABLES",
+      "playtime_hours": 6.3,
+      "appid": 2543510
     },
     {
       "name": "Belladonna",
@@ -1102,11 +1177,6 @@
       "appid": 1075740
     },
     {
-      "name": "9 Kings Demo",
-      "playtime_hours": 2,
-      "appid": 3122250
-    },
-    {
       "name": "Caliper",
       "playtime_hours": 2,
       "appid": 581840
@@ -1225,11 +1295,6 @@
       "name": "Guacamelee! Gold Edition",
       "playtime_hours": 1.8,
       "appid": 214770
-    },
-    {
-      "name": "He is Coming Demo",
-      "playtime_hours": 1.8,
-      "appid": 2984660
     },
     {
       "name": "Cubemen 2",
@@ -1492,11 +1557,6 @@
       "appid": 1941000
     },
     {
-      "name": "Laguna Rosa: A long story with reckless consequences Demo",
-      "playtime_hours": 1.2,
-      "appid": 5138120
-    },
-    {
       "name": "LYSSA: Goddess of Rage Demo",
       "playtime_hours": 1.2,
       "appid": 5149080
@@ -1637,6 +1697,11 @@
       "appid": 431810
     },
     {
+      "name": "Sex Idler",
+      "playtime_hours": 1,
+      "appid": 4612060
+    },
+    {
       "name": "Midnight",
       "playtime_hours": 1,
       "appid": 431460
@@ -1685,11 +1750,6 @@
       "name": "Future Breach 64 Demo",
       "playtime_hours": 0.9,
       "appid": 3172210
-    },
-    {
-      "name": "Slutopia Demo",
-      "playtime_hours": 0.9,
-      "appid": 4612700
     },
     {
       "name": "Lust Age Demo",
@@ -1745,6 +1805,11 @@
       "name": "World Crafter TD: Prologue",
       "playtime_hours": 0.8,
       "appid": 3099690
+    },
+    {
+      "name": "Horde Below Demo",
+      "playtime_hours": 0.8,
+      "appid": 5419430
     },
     {
       "name": "Hitman: Blood Money",
@@ -1842,6 +1907,11 @@
       "appid": 3330500
     },
     {
+      "name": "Agent of Strange: Arrival",
+      "playtime_hours": 0.7,
+      "appid": 4424740
+    },
+    {
       "name": "Linked",
       "playtime_hours": 0.7,
       "appid": 596590
@@ -1875,6 +1945,11 @@
       "name": "Woodle Tree 2: Deluxe+",
       "playtime_hours": 0.6,
       "appid": 1173740
+    },
+    {
+      "name": "Laguna Rosa: A long story with reckless consequences",
+      "playtime_hours": 0.6,
+      "appid": 4450390
     },
     {
       "name": "Heroes of Lust and Magic",
@@ -2012,6 +2087,11 @@
       "appid": 2779460
     },
     {
+      "name": "Babes and Battles",
+      "playtime_hours": 0.5,
+      "appid": 4734530
+    },
+    {
       "name": "Cubemen",
       "playtime_hours": 0.4,
       "appid": 207250
@@ -2035,6 +2115,11 @@
       "name": "Hold your houses",
       "playtime_hours": 0.4,
       "appid": 586790
+    },
+    {
+      "name": "MEMOLOGY: GOYDA",
+      "playtime_hours": 0.4,
+      "appid": 2629330
     },
     {
       "name": "Suicide Guy: The Lost Dreams",
@@ -2077,6 +2162,11 @@
       "appid": 2575070
     },
     {
+      "name": "Five nights at Floppa",
+      "playtime_hours": 0.3,
+      "appid": 1878740
+    },
+    {
       "name": "Caveman World: Mountains of Unga Boonga",
       "playtime_hours": 0.3,
       "appid": 462960
@@ -2102,6 +2192,26 @@
       "appid": 109700
     },
     {
+      "name": "Hentai Mosaique Vip Room",
+      "playtime_hours": 0.2,
+      "appid": 1035610
+    },
+    {
+      "name": "Hentai Bad Girls",
+      "playtime_hours": 0.2,
+      "appid": 1111030
+    },
+    {
+      "name": "Hentai Furry",
+      "playtime_hours": 0.2,
+      "appid": 1260390
+    },
+    {
+      "name": "EXIT KUN",
+      "playtime_hours": 0.2,
+      "appid": 2781370
+    },
+    {
       "name": "Sid Meier's Civilization III: Complete",
       "playtime_hours": 0.2,
       "appid": 3910
@@ -2112,9 +2222,14 @@
       "appid": 510660
     },
     {
-      "name": "MEMOLOGY: GOYDA",
+      "name": "The Wild Eight",
       "playtime_hours": 0.2,
-      "appid": 2629330
+      "appid": 526160
+    },
+    {
+      "name": "One Gun Guy",
+      "playtime_hours": 0.2,
+      "appid": 1200580
     },
     {
       "name": "Decks of the Damned Demo",
@@ -2135,11 +2250,6 @@
       "name": "Fantasy General II: Prologue",
       "playtime_hours": 0.1,
       "appid": 1286480
-    },
-    {
-      "name": "Five nights at Floppa",
-      "playtime_hours": 0.1,
-      "appid": 1878740
     },
     {
       "name": "SEXTS",
@@ -2212,24 +2322,9 @@
       "appid": 237110
     },
     {
-      "name": "Hentai Bad Girls",
-      "playtime_hours": 0,
-      "appid": 1111030
-    },
-    {
-      "name": "Hentai Furry",
-      "playtime_hours": 0,
-      "appid": 1260390
-    },
-    {
       "name": "WARCANA",
       "playtime_hours": 0,
       "appid": 2022930
-    },
-    {
-      "name": "EXIT KUN",
-      "playtime_hours": 0,
-      "appid": 2781370
     },
     {
       "name": "Counter-Strike: Condition Zero",
@@ -2622,6 +2717,11 @@
       "appid": 460960
     },
     {
+      "name": "Stars in Shadow",
+      "playtime_hours": 0,
+      "appid": 464880
+    },
+    {
       "name": "Ninja Stealth",
       "playtime_hours": 0,
       "appid": 485450
@@ -2737,11 +2837,6 @@
       "appid": 645630
     },
     {
-      "name": "Grav Blazer",
-      "playtime_hours": 0,
-      "appid": 657590
-    },
-    {
       "name": "Field of Glory II",
       "playtime_hours": 0,
       "appid": 660160
@@ -2760,11 +2855,6 @@
       "name": "Grav Blazer Squared",
       "playtime_hours": 0,
       "appid": 703530
-    },
-    {
-      "name": "Trivia Vault: Mini Mixed Trivia",
-      "playtime_hours": 0,
-      "appid": 706320
     },
     {
       "name": "Distant Space 2",
@@ -2797,6 +2887,11 @@
       "appid": 769920
     },
     {
+      "name": "Hexologic",
+      "playtime_hours": 0,
+      "appid": 785890
+    },
+    {
       "name": "Trivia Vault Olympics Trivia",
       "playtime_hours": 0,
       "appid": 805880
@@ -2820,11 +2915,6 @@
       "name": "Trivia Vault: Business Trivia",
       "playtime_hours": 0,
       "appid": 858420
-    },
-    {
-      "name": "Gravity Circuit",
-      "playtime_hours": 0,
-      "appid": 858710
     },
     {
       "name": "Trivia Vault: Toy Trivia",
@@ -2972,6 +3062,11 @@
       "appid": 1531540
     },
     {
+      "name": "Asleep: Act 1",
+      "playtime_hours": 0,
+      "appid": 1583850
+    },
+    {
       "name": "Hellslave",
       "playtime_hours": 0,
       "appid": 1608450
@@ -3037,7 +3132,12 @@
       "appid": 1990740
     },
     {
-      "name": "Dokimon",
+      "name": "Dicefolk",
+      "playtime_hours": 0,
+      "appid": 1996430
+    },
+    {
+      "name": "Dokimon Quest",
       "playtime_hours": 0,
       "appid": 2019300
     },
@@ -3075,11 +3175,6 @@
       "name": "SMITE 2",
       "playtime_hours": 0,
       "appid": 2437170
-    },
-    {
-      "name": "GUNTOUCHABLES",
-      "playtime_hours": 0,
-      "appid": 2543510
     },
     {
       "name": "WHAT THE PAK?!",
