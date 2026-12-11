@@ -1,24 +1,24 @@
 {
-  "export_date": "2026-11-26T09:03:52.445Z",
+  "export_date": "2026-12-11T00:14:08.154Z",
   "steamid64": "76561198050969295",
   "vanity": "-",
   "personaname": "(^itzagud.net*0)",
   "profile_url": "https://steamcommunity.com/profiles/76561198050969295/",
   "avatar_url": "https://avatars.steamstatic.com/e2e0ddd4fbb464eaa08c7d9727d6411b3f6730ad_full.jpg",
   "statistics": {
-    "total_hours": 6676.4,
-    "total_games": 655,
-    "unplayed_games": 193,
-    "average_hours": 14.5,
+    "total_hours": 6643.4,
+    "total_games": 671,
+    "unplayed_games": 195,
+    "average_hours": 14,
     "most_played": {
       "name": "Void War",
-      "hours": 683.9
+      "hours": 685.5
     }
   },
   "games": [
     {
       "name": "Void War",
-      "playtime_hours": 683.9,
+      "playtime_hours": 685.5,
       "appid": 2853590
     },
     {
@@ -125,11 +125,6 @@
       "name": "Max Payne",
       "playtime_hours": 44.9,
       "appid": 12140
-    },
-    {
-      "name": "Island Sort Demo",
-      "playtime_hours": 44.3,
-      "appid": 5426450
     },
     {
       "name": "Magic: The Gathering Arena",
@@ -542,11 +537,6 @@
       "appid": 212500
     },
     {
-      "name": "He is Coming Demo",
-      "playtime_hours": 9,
-      "appid": 2984660
-    },
-    {
       "name": "Sniper Elite 3",
       "playtime_hours": 8.3,
       "appid": 238090
@@ -642,6 +632,16 @@
       "appid": 226840
     },
     {
+      "name": "Without a Dawn",
+      "playtime_hours": 6,
+      "appid": 3145620
+    },
+    {
+      "name": "Alina of the Arena Demo",
+      "playtime_hours": 5.9,
+      "appid": 1739790
+    },
+    {
       "name": "Wait - Extended",
       "playtime_hours": 5.8,
       "appid": 347730
@@ -665,6 +665,11 @@
       "name": "Space Rangers HD: A War Apart",
       "playtime_hours": 5.3,
       "appid": 214730
+    },
+    {
+      "name": "Void Sirens",
+      "playtime_hours": 5.2,
+      "appid": 4207470
     },
     {
       "name": "World of Warships",
@@ -1032,7 +1037,7 @@
       "appid": 362890
     },
     {
-      "name": "BioShock Infinite",
+      "name": "BioShock Infinite: Legacy Edition",
       "playtime_hours": 2.3,
       "appid": 8870
     },
@@ -1045,11 +1050,6 @@
       "name": "Blades & Trades Demo",
       "playtime_hours": 2.3,
       "appid": 4665220
-    },
-    {
-      "name": "The First Pixel Demo",
-      "playtime_hours": 2.3,
-      "appid": 5295310
     },
     {
       "name": "Sir, You Are Being Hunted",
@@ -1332,7 +1332,7 @@
       "appid": 378720
     },
     {
-      "name": "BioShock 2 Remastered",
+      "name": "BioShock 2: Legacy Edition",
       "playtime_hours": 1.7,
       "appid": 409720
     },
@@ -1342,7 +1342,7 @@
       "appid": 200710
     },
     {
-      "name": "BioShock Remastered",
+      "name": "BioShock: Legacy Edition",
       "playtime_hours": 1.6,
       "appid": 409710
     },
@@ -1447,9 +1447,9 @@
       "appid": 1234940
     },
     {
-      "name": "Quiet Bloom Demo",
+      "name": "Slimetopia Demo",
       "playtime_hours": 1.4,
-      "appid": 5324830
+      "appid": 5511820
     },
     {
       "name": "POBEDA",
@@ -1485,6 +1485,11 @@
       "name": "Deep Eclipse",
       "playtime_hours": 1.3,
       "appid": 326990
+    },
+    {
+      "name": "For The King",
+      "playtime_hours": 1.3,
+      "appid": 527230
     },
     {
       "name": "SOVL",
@@ -1557,19 +1562,9 @@
       "appid": 1941000
     },
     {
-      "name": "LYSSA: Goddess of Rage Demo",
-      "playtime_hours": 1.2,
-      "appid": 5149080
-    },
-    {
       "name": "Dirty Deal Demo",
       "playtime_hours": 1.2,
       "appid": 5175110
-    },
-    {
-      "name": "SexDriveIsekai Demo",
-      "playtime_hours": 1.2,
-      "appid": 5175290
     },
     {
       "name": "Orange Cast",
@@ -1600,6 +1595,11 @@
       "name": "Sex of Thrones 👑 Prologue",
       "playtime_hours": 1.2,
       "appid": 2756820
+    },
+    {
+      "name": "Last Call Market Demo",
+      "playtime_hours": 1.2,
+      "appid": 5603940
     },
     {
       "name": "Space Survival",
@@ -1645,6 +1645,11 @@
       "name": "The Pegasus Expedition",
       "playtime_hours": 1.1,
       "appid": 1521070
+    },
+    {
+      "name": "LYSSA: Goddess of Rage",
+      "playtime_hours": 1.1,
+      "appid": 5096020
     },
     {
       "name": "Weable",
@@ -1787,6 +1792,11 @@
       "appid": 1578650
     },
     {
+      "name": "Heretic's Fork",
+      "playtime_hours": 0.8,
+      "appid": 2181610
+    },
+    {
       "name": "Desire Inn",
       "playtime_hours": 0.8,
       "appid": 3956380
@@ -1795,11 +1805,6 @@
       "name": "HELLCARD II Demo",
       "playtime_hours": 0.8,
       "appid": 5246950
-    },
-    {
-      "name": "Heretic's Fork",
-      "playtime_hours": 0.8,
-      "appid": 2181610
     },
     {
       "name": "World Crafter TD: Prologue",
@@ -1845,6 +1850,11 @@
       "name": "None Shall Intrude: Descent",
       "playtime_hours": 0.8,
       "appid": 3024640
+    },
+    {
+      "name": "Pawn Shop Tycoon Demo",
+      "playtime_hours": 0.8,
+      "appid": 5603350
     },
     {
       "name": "Mafia II: Definitive Edition",
@@ -1920,6 +1930,11 @@
       "name": "Kinky Cats",
       "playtime_hours": 0.7,
       "appid": 3339200
+    },
+    {
+      "name": "Church Tycoon Demo",
+      "playtime_hours": 0.7,
+      "appid": 5574730
     },
     {
       "name": "Space Pilgrim Episode II: Epsilon Indi",
@@ -2097,6 +2112,11 @@
       "appid": 207250
     },
     {
+      "name": "MEMOLOGY: GOYDA",
+      "playtime_hours": 0.4,
+      "appid": 2629330
+    },
+    {
       "name": "Risen Kingdom",
       "playtime_hours": 0.4,
       "appid": 1216880
@@ -2117,9 +2137,9 @@
       "appid": 586790
     },
     {
-      "name": "MEMOLOGY: GOYDA",
+      "name": "Five nights at Floppa",
       "playtime_hours": 0.4,
-      "appid": 2629330
+      "appid": 1878740
     },
     {
       "name": "Suicide Guy: The Lost Dreams",
@@ -2162,11 +2182,6 @@
       "appid": 2575070
     },
     {
-      "name": "Five nights at Floppa",
-      "playtime_hours": 0.3,
-      "appid": 1878740
-    },
-    {
       "name": "Caveman World: Mountains of Unga Boonga",
       "playtime_hours": 0.3,
       "appid": 462960
@@ -2177,49 +2192,39 @@
       "appid": 6810
     },
     {
+      "name": "Stars in Shadow",
+      "playtime_hours": 0.3,
+      "appid": 464880
+    },
+    {
+      "name": "Hentai Furry",
+      "playtime_hours": 0.3,
+      "appid": 1260390
+    },
+    {
       "name": "Dreamland",
       "playtime_hours": 0.3,
       "appid": 2176560
     },
     {
-      "name": "Galactic Civilizations II: Ultimate Edition",
-      "playtime_hours": 0.3,
-      "appid": 202200
-    },
-    {
-      "name": "Achron",
-      "playtime_hours": 0.2,
-      "appid": 109700
-    },
-    {
       "name": "Hentai Mosaique Vip Room",
-      "playtime_hours": 0.2,
+      "playtime_hours": 0.3,
       "appid": 1035610
     },
     {
       "name": "Hentai Bad Girls",
-      "playtime_hours": 0.2,
+      "playtime_hours": 0.3,
       "appid": 1111030
     },
     {
-      "name": "Hentai Furry",
-      "playtime_hours": 0.2,
-      "appid": 1260390
-    },
-    {
       "name": "EXIT KUN",
-      "playtime_hours": 0.2,
+      "playtime_hours": 0.3,
       "appid": 2781370
     },
     {
-      "name": "Sid Meier's Civilization III: Complete",
-      "playtime_hours": 0.2,
-      "appid": 3910
-    },
-    {
-      "name": "Big Bang Empire",
-      "playtime_hours": 0.2,
-      "appid": 510660
+      "name": "Galactic Civilizations II: Ultimate Edition",
+      "playtime_hours": 0.3,
+      "appid": 202200
     },
     {
       "name": "The Wild Eight",
@@ -2230,6 +2235,21 @@
       "name": "One Gun Guy",
       "playtime_hours": 0.2,
       "appid": 1200580
+    },
+    {
+      "name": "Achron",
+      "playtime_hours": 0.2,
+      "appid": 109700
+    },
+    {
+      "name": "Sid Meier's Civilization III: Complete",
+      "playtime_hours": 0.2,
+      "appid": 3910
+    },
+    {
+      "name": "Big Bang Empire",
+      "playtime_hours": 0.2,
+      "appid": 510660
     },
     {
       "name": "Decks of the Damned Demo",
@@ -2277,9 +2297,34 @@
       "appid": 292930
     },
     {
+      "name": "SKYHILL",
+      "playtime_hours": 0.1,
+      "appid": 382140
+    },
+    {
+      "name": "Peekaboo",
+      "playtime_hours": 0.1,
+      "appid": 1048100
+    },
+    {
+      "name": "Dungeon Forge",
+      "playtime_hours": 0.1,
+      "appid": 5080420
+    },
+    {
       "name": "Zen Bound® 2",
       "playtime_hours": 0.1,
       "appid": 61600
+    },
+    {
+      "name": "Hentai Sweet Girls",
+      "playtime_hours": 0.1,
+      "appid": 1077410
+    },
+    {
+      "name": "Shadowlight",
+      "playtime_hours": 0.1,
+      "appid": 5180470
     },
     {
       "name": "Titan Quest",
@@ -2295,6 +2340,11 @@
       "name": "Cavern of Dreams",
       "playtime_hours": 0,
       "appid": 2059660
+    },
+    {
+      "name": "Deep Drift Fishing",
+      "playtime_hours": 0,
+      "appid": 5374730
     },
     {
       "name": "Uplink",
@@ -2322,9 +2372,29 @@
       "appid": 237110
     },
     {
+      "name": "Cyber Lady",
+      "playtime_hours": 0,
+      "appid": 1258190
+    },
+    {
       "name": "WARCANA",
       "playtime_hours": 0,
       "appid": 2022930
+    },
+    {
+      "name": "FUTA RUNNER: Big Dick Edition",
+      "playtime_hours": 0,
+      "appid": 2608630
+    },
+    {
+      "name": "Cinema Tycoon",
+      "playtime_hours": 0,
+      "appid": 5080410
+    },
+    {
+      "name": "Fruit Frenzy Clicker",
+      "playtime_hours": 0,
+      "appid": 5497300
     },
     {
       "name": "Counter-Strike: Condition Zero",
@@ -2632,6 +2702,11 @@
       "appid": 307690
     },
     {
+      "name": "Vertical Drop Heroes HD",
+      "playtime_hours": 0,
+      "appid": 311480
+    },
+    {
       "name": "Robin's Island Adventure",
       "playtime_hours": 0,
       "appid": 323260
@@ -2715,11 +2790,6 @@
       "name": "The Deed: Dynasty",
       "playtime_hours": 0,
       "appid": 460960
-    },
-    {
-      "name": "Stars in Shadow",
-      "playtime_hours": 0,
-      "appid": 464880
     },
     {
       "name": "Ninja Stealth",
@@ -3290,6 +3360,16 @@
       "name": "Call of Duty®: Modern Warfare® 4 - Beta",
       "playtime_hours": 0,
       "appid": 4783780
+    },
+    {
+      "name": "Zombies Idle Defense Tycoon",
+      "playtime_hours": 0,
+      "appid": 5434890
+    },
+    {
+      "name": "Mossmingle",
+      "playtime_hours": 0,
+      "appid": 5495900
     }
   ],
   "source": "GameIndustry.eu"
